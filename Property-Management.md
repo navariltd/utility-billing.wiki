@@ -49,9 +49,10 @@ Each unit is independently managed for contracts, billing, and utilities.
 graph TD
     A["Customer / Lead / Prospect (CRM)"] --> B["Create Service Request"]
     B --> C["Auto Create Customer on Submit (if enabled)"]
-    C --> E["Contract (Optional/Required via Settings)"]
-    C --> F["Create Sales Order (Deposit)"]
+    C --> F["Contract"]
+    C --> E["Create Sales Order (Deposit) - Optional/Required via Settings"]
     E --> F
+    F --> G
     C --> G["Create Sales Invoice (Rent)"]
     E --> G
     G --> H["Auto Repeat (Recurring Invoicing)"]
@@ -75,29 +76,9 @@ This acts as the **lead intake form** for tenants and is the **trigger point** f
 
 ---
 
-### 2️⃣ Create Property Contract
+### 2️⃣ Generate Sales Order (Deposit / Booking)
 
-![Contract Screenshot](./utility_billing/docs/images/contract.png)
-
-From an approved Service Request:
-
-- Draft a **Property Contract**
-- Define:
-  - Contract period
-  - Rental frequency (monthly, quarterly, yearly)
-  - Rent escalation rules (optional)
-  - Deposit terms
-- Link:
-  - Tenant (Customer)
-  - Unit(s)
-
-This contract governs all subsequent financial documents.
-
----
-
-### 3️⃣ Generate Sales Order (Deposit / Booking)
-
-![Sales Order Modal](./utility_billing/docs/images/service_request_salesorder_modal.png)
+![Sales Order Modal](./images/service_request_salesorder_modal.png)
 
 Directly from the service request:
 
@@ -109,9 +90,27 @@ Directly from the service request:
 
 ---
 
+### 3️⃣ Create Property Contract
+
+![Contract Screenshot](./images/contract.png)
+
+From an approved Service Request:
+
+- Draft a **Property Contract**
+- Define:
+  - Contract period
+  - Deposit terms
+- Link:
+  - Tenant (Customer)
+  - Unit(s)
+
+This contract manages the tenency.
+
+---
+
 ### 4️⃣ Sales Invoice (Recurring Rent)
 
-![Sales Invoice Modal](./utility_billing/docs/images/service_request_salesinvoice_modal.png)
+![Sales Invoice Modal](./images/service_request_salesinvoice_modal.png)
 
 Rent is billed based on the contract:
 

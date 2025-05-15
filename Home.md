@@ -76,11 +76,12 @@ Explore the doctypes that power the system. Below are categorized lists of **new
 
 ### 🆕 New Doctypes
 
-- 🏠 [Utility Billing Settings](./Settings)
-- 🏠 [Utility Property](./Property)
-- 📨 [Utility Service Request](./Service-Request)
-- 📊 [Utility Bill Structure](./Bill-Structure)
-- 🔢 [Meter Reading](./Meter-Reading)
+- ⚙️ [Utility Billing Settings](./Settings)
+- 🏢 [Utility Property](./Property)
+- 📝 [Utility Service Request](./Service-Request)
+- 🧾 [Utility Bill Structure](./Bill-Structure)
+- 📈 [Meter Reading](./Meter-Reading)
+- 🪙 [Billing Adjustment Rule](./Billing-Adjustment-Rule)
 
 ## 🛠️ Installation (Self-Hosted)
 
