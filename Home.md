@@ -83,6 +83,19 @@ Explore the doctypes that power the system. Below are categorized lists of **new
 - 📈 [Meter Reading](./Meter-Reading)
 - 🪙 [Billing Adjustment Rule](./Billing-Adjustment-Rule)
 
+## 📊 Reports
+
+Get actionable insights from your utility and property data with our built-in reports. These reports help you monitor availability, manage service requests, oversee tenancy details, and track utility consumption—empowering better decision-making across your operations.
+
+### Main Reports:
+
+- **🏢 Property Availability Report** – Track real-time inventory, occupancy, and asset value.
+- **🛠️ Service Request Summary** – Monitor service request lifecycles and billing progress.
+- **📝 Tenancy Summary Report** – Manage leases, durations, and contract changes.
+- **🔌 Meter Reading Summary** – Analyze utility consumption, tariff blocks, and billing.
+
+## [![View Reports](https://img.shields.io/badge/%F0%9F%91%89%20Explore%20More-6f42c1?style=for-the-badge&logo=github)](./Reports)
+
 ## 🛠️ Installation (Self-Hosted)
 
 ```bash
