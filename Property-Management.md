@@ -14,6 +14,7 @@ It supports:
 - 💰 Deposit collection
 - 🔁 Rent invoicing via Auto Repeat
 - ⚡ Utility billing
+- 👥 **Tenant**: Managed as a customer for seamless billing integration
 
 ![Utility & Property Overview](./utility_billing/docs/images/uility_property.png)
 
@@ -104,7 +105,7 @@ From an approved Service Request:
   - Tenant (Customer)
   - Unit(s)
 
-This contract manages the tenency.
+This contract manages the tenancy.
 
 ---
 
